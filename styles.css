@@ -319,3 +319,21 @@ input,textarea,[contenteditable="true"]{cursor:text}
 #detail.haike-project .project-detail-cover{background:transparent}
 
 .haike-route-color{width:100%;height:120px}
+
+/* Nissan film and Instagram carousel images. */
+.project-video{display:block;width:100%;max-width:720px;max-height:80vh;margin:24px auto 0;background:#161218;object-fit:contain;border-radius:8px}
+.nissan-post-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.nissan-post-grid img{aspect-ratio:1;object-fit:contain}
+@media(max-width:900px){.nissan-post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.nissan-post-grid{grid-template-columns:1fr}}
+
+/* Prominent invitation to try the Taishin interactive prototype. */
+.project-action.prototype-action{display:flex;align-items:center;justify-content:space-between;gap:24px;white-space:normal;width:min(100%,480px);padding:20px 24px;margin:10px 0 6px;background:#b91d32;color:#fff;border:2px solid #b91d32;border-radius:16px;box-shadow:0 6px 0 #7f1324,0 12px 24px #b91d3226;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.prototype-action strong{display:block;font-size:20px;line-height:1.5;font-weight:900}
+.prototype-action small{display:block;margin-top:6px;font-size:13px;line-height:1.6;color:#fff0dc}
+.prototype-arrow{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:50%;background:#fff0dc;color:#a31529;font-size:28px}
+.project-action.prototype-action:hover{background:#a31529;transform:translateY(-3px);box-shadow:0 9px 0 #7f1324,0 16px 28px #b91d3233}
+.project-action.prototype-action:focus-visible{outline:3px solid #7f1324;outline-offset:5px}
+.project-action.prototype-action:active{transform:translateY(3px);box-shadow:0 3px 0 #7f1324}
+@media(max-width:550px){.project-action.prototype-action{padding:18px;gap:12px;width:100%}.prototype-action strong{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.project-action.prototype-action{transition:none}.project-action.prototype-action:hover{transform:none}}

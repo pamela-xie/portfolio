@@ -480,6 +480,145 @@ const projects = [
         ]
       }
     ]
+  },
+  {
+    "id": "nissan",
+    "title": "《不用充電的電動車－搭訕篇》",
+    "category": "2023-2024裕隆日產汽車創新風雲賞",
+    "cover": "nissan-cover.png",
+    "preview": "nissan-cover.png",
+    "link": "#project/nissan",
+    "description": "",
+    "demo": false,
+    "award": "2023-2024裕隆日產汽車創新風雲賞-優勝獎",
+    "action": {
+      "label": "點擊查看企劃書",
+      "url": "https://8a2d3108-4160-470d-ab53-42490e985e53.filesusr.com/ugd/a0886a_fbb137a3d4f34a5286cf690fc31f225b.pdf"
+    },
+    "blocks": [
+      {
+        "images": [
+          {
+            "src": "nissan-trophy.jpg",
+            "alt": "2023-2024裕隆日產汽車創新風雲賞獎盃"
+          }
+        ]
+      },
+      {
+        "title": "不用充電的電動車－搭訕篇",
+        "paragraphs": [
+          "本片以幽默方式擬人化一群電動車，聚集在名為「電力調飲店」的地方等待充電，反映現代電車主面臨的焦慮與不便。隨著一位神祕女子出現，劇情意外反轉，揭露她實為 Nissan X-TRAIL e-POWER 油電混合車——不需充電，卻能提供安靜又平順的駕駛體驗。本片透過簡單明快的敘事與角色設定，將產品優勢「不需充電就能有電車般的享受」具象呈現，強化觀眾記憶點。"
+        ],
+        "video": {
+          "src": "nissan-reel-web.mp4",
+          "label": "不用充電的電動車－搭訕篇"
+        }
+      },
+      {
+        "title": "IG POST:",
+        "paragraphs": [
+          "在一個充滿焦慮的充電站，一群電車們對漫長的等待感到無奈。\n而她，卻輕鬆上路，不需要充電！為什麼？因為她擁有 NissanX-trail e-POWER 智能發電系統，僅靠燃油運行，依然能提供如同電車般順暢與安靜的駕駛體驗。想了解更多她的秘密嗎？"
+        ]
+      },
+      {
+        "layout": "nissan-post-grid",
+        "images": [
+          {
+            "src": "nissan-post-01.jpg",
+            "alt": "IG POST 貼文圖片 01"
+          },
+          {
+            "src": "nissan-post-02.jpg",
+            "alt": "IG POST 貼文圖片 02"
+          },
+          {
+            "src": "nissan-post-03.jpg",
+            "alt": "IG POST 貼文圖片 03"
+          },
+          {
+            "src": "nissan-post-04.jpg",
+            "alt": "IG POST 貼文圖片 04"
+          },
+          {
+            "src": "nissan-post-05.jpg",
+            "alt": "IG POST 貼文圖片 05"
+          },
+          {
+            "src": "nissan-post-06.jpg",
+            "alt": "IG POST 貼文圖片 06"
+          },
+          {
+            "src": "nissan-post-07.jpg",
+            "alt": "IG POST 貼文圖片 07"
+          },
+          {
+            "src": "nissan-post-08.jpg",
+            "alt": "IG POST 貼文圖片 08"
+          },
+          {
+            "src": "nissan-post-09.jpg",
+            "alt": "IG POST 貼文圖片 09"
+          },
+          {
+            "src": "nissan-post-10.jpg",
+            "alt": "IG POST 貼文圖片 10"
+          },
+          {
+            "src": "nissan-post-11.jpg",
+            "alt": "IG POST 貼文圖片 11"
+          },
+          {
+            "src": "nissan-post-12.jpg",
+            "alt": "IG POST 貼文圖片 12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taishin",
+    "title": "你是哪一種愛的力量？",
+    "category": "台新銀行公益慈善基金會｜公益互動心理測驗設計",
+    "cover": "taishin-cover.png",
+    "preview": "taishin-cover.png",
+    "link": "#project/taishin",
+    "description": "",
+    "demo": false,
+    "action": {
+      "label": "互動作品展示",
+      "url": "https://www.figma.com/proto/opDTIKGlWSikSSOtLmH7Hw/%E5%8F%B0%E6%96%B0%E6%85%88%E5%96%84%E7%B6%B2%E9%A0%81_%E5%BF%83%E7%90%86%E6%B8%AC%E9%A9%97?node-id=6-1182&page-id=0%3A1&starting-point-node-id=6%3A1182&utm_source=chatgpt.com"
+    },
+    "sections": [
+      {
+        "title": "作品介紹",
+        "paragraphs": [
+          "以台新銀行公益慈善基金會「您的一票，決定愛的力量」為設計主題，結合心理測驗與公益議題，透過溫暖的色彩及親切的插畫，引導使用者探索自己所關注的公益方向。",
+          "使用 Figma 進行網頁介面設計，透過 Components 建立可重複使用的 UI 元件，並運用 Prototype 串接測驗流程，將靜態視覺轉化為可操作的互動網頁原型。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shopee",
+    "title": "Shopee｜電商 APP 介面與互動設計",
+    "category": "Figma 元件建構/介面狀態/互動動畫實作",
+    "cover": "shopee-cover.png",
+    "preview": "shopee-cover.png",
+    "link": "#project/shopee",
+    "description": "",
+    "demo": false,
+    "action": {
+      "label": "互動作品展示",
+      "url": "https://www.figma.com/proto/wXrfo1J9pskELAQGg8hIT9/Untitled?node-id=3-6&p=f&t=V6t3wE1JAClKRtAG-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1"
+    },
+    "sections": [
+      {
+        "title": "作品介紹",
+        "paragraphs": [
+          "本作品為課堂 UI 介面設計實作，以蝦皮購物 APP 為參考，透過 Figma 建立不同功能頁面與可重複使用的介面元件，並結合元件變體、頁面切換及互動動畫，模擬實際 APP 的操作體驗，藉此熟悉介面元件的建構邏輯與動態互動設計。"
+        ]
+      }
+    ]
   }
 ];
 const windows = [...document.querySelectorAll('.window')];
@@ -807,6 +946,14 @@ addEventListener('resize', () => windows.forEach(win => {
       if (!paragraph) continue;
       const p = document.createElement('p'); p.textContent = paragraph; section.append(p);
     }
+    if (block.video) {
+      const video = document.createElement('video');
+      video.className = 'project-video'; video.controls = true; video.preload = 'metadata';
+      video.playsInline = true; video.src = block.video.src;
+      video.setAttribute('aria-label', block.video.label);
+      const fallback = document.createElement('a'); fallback.href = block.video.src;
+      fallback.textContent = '下載影片觀看'; video.append(fallback); section.append(video);
+    }
     if (block.images) {
       section.className = 'project-image-sequence' + (block.layout ? ' ' + block.layout : '');
       for (const item of block.images) {
@@ -854,7 +1001,17 @@ addEventListener('resize', () => windows.forEach(win => {
     const titleLine = document.createElement('div'); titleLine.className = 'project-title-line'; titleLine.append(title);
     if (project.action) {
       const action = document.createElement('a'); action.className = 'project-action'; action.textContent = project.action.label;
-      action.href = project.action.url; action.target = '_blank'; action.rel = 'noopener'; titleLine.append(action);
+      action.href = project.action.url; action.target = '_blank'; action.rel = 'noopener';
+      if (project.id === 'taishin' || project.id === 'shopee') {
+        action.classList.add('prototype-action');
+        const copy = document.createElement('span');
+        const label = document.createElement('strong'); label.textContent = '點此體驗｜互動作品展示';
+        const hint = document.createElement('small'); hint.textContent = project.id === 'shopee' ? '親自操作 APP 介面 · 開啟 Figma 原型' : '親自操作心理測驗 · 開啟 Figma 原型';
+        const arrow = document.createElement('span'); arrow.className = 'prototype-arrow'; arrow.textContent = '↗'; arrow.setAttribute('aria-hidden', 'true');
+        copy.append(label, hint); action.replaceChildren(copy, arrow);
+        action.setAttribute('aria-label', '點此體驗互動作品展示：在新分頁開啟 ' + project.title + ' Figma 原型');
+      }
+      titleLine.append(action);
     }
     summary.append(titleLine, category);
     for (const label of [project.award, ...(project.extraAwards || [])].filter(Boolean)) {
