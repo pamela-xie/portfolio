@@ -619,6 +619,125 @@ const projects = [
         ]
       }
     ]
+  },
+  {
+    "id": "qishufang",
+    "title": "憩書坊 CIS",
+    "category": "CIS設計",
+    "cover": "qishufang-cover.png",
+    "preview": "qishufang-cover.png",
+    "link": "#project/qishufang",
+    "description": "",
+    "demo": false,
+    "sections": [
+      {
+        "title": "作品介紹",
+        "paragraphs": [
+          "現代人手一本書，有些人讀的是漫畫書，有些人讀的書是手作類的糕點書，有些人讀的是奇幻類小說……",
+          "當人們在讀書時，想要一個安靜的環境，又想要在舒服的地方看書。想提供給這些讀書的人們一個舒適的環境，打造了「憩書坊」。「憩」是休息的意思，綠色是大自然常見的顏色，有著健康、生命、放鬆……等清爽的印象。將商標繪製成是一本葉子封面的書籍。而店名的字體融入了葉子的脈和葉子邊的弧度。吉祥物想給人一種放鬆的感覺，像是躺在雲上，故繪製了一隻羊，再將羊的角改成了葉子。再配上一個拿著書本戴著眼鏡給人一種親近感覺的小男孩。"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "qishufang-cis.jpg",
+        "alt": "憩書坊 CIS 完整設計展示：標誌、標準字、吉祥物與應用設計"
+      }
+    ]
+  },
+  {
+    "id": "one-kwh",
+    "title": "一度電的生活",
+    "category": "瓩設計/逐格動畫",
+    "cover": "one-kwh-cover.png",
+    "preview": "one-kwh-cover.png",
+    "link": "#project/one-kwh",
+    "description": "",
+    "demo": false,
+    "actions": [
+      {
+        "label": "點擊查看企劃書",
+        "url": "one-kwh-proposal.pdf"
+      },
+      {
+        "label": "觀看影片 ↗",
+        "url": "https://www.youtube.com/watch?v=pugiSc7McAQ"
+      }
+    ],
+    "sections": [
+      {
+        "title": "作品介紹",
+        "paragraphs": [
+          "隨在零碳未來的主軸架構下，從能源轉型、儲能發展、智慧用電、節約能源等面向切入，希望連帶喚起大眾對於環境永續議題的重視，進而重新思考一度電的可能性。想要以日常生活延伸出一度電可以做什麼事情，動畫中從日常生活讓大家發現一度電的威力不容小覷，以及希望大家把一度電運用得當，不要進行過度的浪費。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "filial-piety",
+    "title": "即時行孝",
+    "category": "逐格動畫",
+    "cover": "filial-piety-cover.png",
+    "preview": "filial-piety-cover.png",
+    "link": "#project/filial-piety",
+    "description": "",
+    "demo": false,
+    "actions": [
+      {
+        "label": "點擊查看企劃書",
+        "url": "filial-piety-proposal.pdf"
+      },
+      {
+        "label": "觀看影片 ↗",
+        "url": "https://www.youtube.com/watch?v=AR0ulGLSYeM"
+      }
+    ],
+    "sections": [
+      {
+        "title": "作品介紹",
+        "paragraphs": [
+          "追溯小時候，男孩是母親的掌上明珠。長大後母親雖感到不捨，但任放手讓孩子去追夢。有天，聽到電話中母親暈倒在地的聲音。男孩心急的趕去醫院卻沒想到成為了最後見到母親。"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ang-gu-kueh",
+    "title": "紅龜粿",
+    "category": "品牌識別與包裝設計",
+    "cover": "ang-gu-packaging.jpg",
+    "preview": "ang-gu-packaging.jpg",
+    "link": "#project/ang-gu-kueh",
+    "description": "",
+    "demo": false,
+    "action": {
+      "label": "點擊查看企劃書",
+      "url": "ang-gu-proposal.pdf"
+    },
+    "sections": [
+      {
+        "title": "作品介紹",
+        "paragraphs": [
+          "以傳統美食「紅龜粿」為核心，透過現代視覺設計重新詮釋傳統文化，提升紅龜粿的品牌辨識度與大眾關注度。",
+          "標誌結合紅龜粿的圓形外觀與「龜」字，傳達團圓、吉祥及長壽的寓意，並融入傳統剪紙藝術、龜殼紋路及糕點壓模圖樣，建立具有文化特色的品牌視覺。",
+          "包裝設計以成年禮、滿月、長壽及生兒育女四種人生祝福為主題，運用不同色彩與象徵圖形呈現其文化意涵，並延伸至紅包袋、書籤及吊飾等文創商品，讓傳統美食以更年輕且貼近日常生活的方式被認識與傳承。"
+        ]
+      }
+    ],
+    "images": [
+      {
+        "src": "ang-gu-brand.png",
+        "alt": "紅龜粿品牌標誌與網格設計"
+      },
+      {
+        "src": "ang-gu-packaging-2.jpg",
+        "alt": "紅龜粿四種人生祝福主題包裝近景"
+      },
+      {
+        "src": "ang-gu-packaging.jpg",
+        "alt": "紅龜粿四款包裝整體展示"
+      }
+    ]
   }
 ];
 const windows = [...document.querySelectorAll('.window')];
@@ -999,9 +1118,9 @@ addEventListener('resize', () => windows.forEach(win => {
     const headingRow = document.createElement('div'); headingRow.className = 'project-heading-row';
     const summary = document.createElement('div'); summary.className = 'project-summary';
     const titleLine = document.createElement('div'); titleLine.className = 'project-title-line'; titleLine.append(title);
-    if (project.action) {
-      const action = document.createElement('a'); action.className = 'project-action'; action.textContent = project.action.label;
-      action.href = project.action.url; action.target = '_blank'; action.rel = 'noopener';
+    for (const projectAction of (project.actions || (project.action ? [project.action] : []))) {
+      const action = document.createElement('a'); action.className = 'project-action'; action.textContent = projectAction.label;
+      action.href = projectAction.url; action.target = '_blank'; action.rel = 'noopener';
       if (project.id === 'taishin' || project.id === 'shopee') {
         action.classList.add('prototype-action');
         const copy = document.createElement('span');
